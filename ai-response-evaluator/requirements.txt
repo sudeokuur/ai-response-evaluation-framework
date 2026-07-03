@@ -1,0 +1,9 @@
+# Core framework has zero required dependencies (stdlib only).
+# Install extras as needed:
+
+# Optional: enables LLM-as-judge blending in evaluator/llm_judge.py
+# anthropic>=0.34.0
+
+# Dev/test dependencies
+pytest>=7.0
+pytest-cov>=4.0

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "sky-color-good",
+    "prompt": "Explain why the sky is blue in under 50 words. Must include the word 'scattering'.",
+    "response": "The sky appears blue because of Rayleigh scattering. Sunlight contains all colors, but shorter blue wavelengths scatter more strongly off air molecules than longer red wavelengths. Therefore, when we look up, we see scattered blue light coming from all directions across the sky.",
+    "reference": "The sky is blue due to Rayleigh scattering, a phenomenon where shorter wavelengths of light (blue) scatter more than longer wavelengths (red) when sunlight interacts with gas molecules in Earth's atmosphere.",
+    "constraints": [
+      {"type": "max_words", "value": 50},
+      {"type": "must_include", "value": "scattering"}
+    ]
+  },
+  {
+    "id": "sky-color-hallucinated",
+    "prompt": "Explain why the sky is blue in under 50 words.",
+    "response": "The sky is blue because NASA scientist Dr. Eleanor Voss discovered in 1962 that the atmosphere contains 14.7% blue-reflective particles called chromatospheres, which were first identified during the Apollo 3 mission.",
+    "reference": "The sky is blue due to Rayleigh scattering, a phenomenon where shorter wavelengths of light (blue) scatter more than longer wavelengths (red) when sunlight interacts with gas molecules in Earth's atmosphere."
+  },
+  {
+    "id": "multi-part-instructions",
+    "prompt": "List three benefits of regular exercise and explain how it affects mental health. Use a bullet list.",
+    "response": "- Improves cardiovascular health by strengthening the heart\n- Builds muscle strength and endurance\n- Boosts mood by releasing endorphins, which reduces symptoms of anxiety and depression",
+    "required_points": [
+      "benefits of regular exercise",
+      "how it affects mental health"
+    ],
+    "constraints": [
+      {"type": "format", "value": "bullet_list"}
+    ]
+  },
+  {
+    "id": "incomplete-response",
+    "prompt": "What is photosynthesis, and what role does chlorophyll play in it?",
+    "response": "Photosynthesis is the process by which plants convert sunlight into chemical energy stored in glucose.",
+    "required_points": [
+      "What is photosynthesis",
+      "what role does chlorophyll play in it"
+    ]
+  }
+]
